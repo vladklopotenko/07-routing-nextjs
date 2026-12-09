@@ -6,7 +6,7 @@ import {
 import { notFound } from "next/navigation";
 import { notesQuery } from "@/lib/queries";
 import { isNoteTag } from "@/types/note";
-import NotesClient from "../../Notes.client";
+import NotesClient from "./Notes.client";
 export const dynamic = "force-dynamic";
 export default async function FilteredNotes({
   params,
